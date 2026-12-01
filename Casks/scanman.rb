@@ -1,6 +1,6 @@
 cask "scanman" do
-  version "0.1.0"
-  sha256 "50c03327270d18e4fec2af057c36e61f17d06500f4e93b5faeb7738f8b7a6730"
+  version "0.2.0"
+  sha256 "89a82745209d6520818dab93c9bc25ce02b69009bc3cc0f88be2d67b18357981"
 
   url "https://github.com/hleinone/scanman/releases/download/v#{version}/Scanman-#{version}.zip"
   name "Scanman"
