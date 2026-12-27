@@ -1,6 +1,6 @@
 cask "scanman" do
-  version "0.5.0"
-  sha256 "f3cebb21e6f7ff2fe597fd972e9b04c11e5ee5435af7fa71594724d66a848d2d"
+  version "0.6.0"
+  sha256 "f0a408ae01e5f50c721dc5ba72d84a5fc384dbf2274b69d60d4d8a10196f32c5"
 
   url "https://github.com/hleinone/scanman/releases/download/v#{version}/Scanman-#{version}.zip"
   name "Scanman"
@@ -15,6 +15,9 @@ cask "scanman" do
     strategy :github_releases
   end
 
+  # Scanman updates itself too (Check for Updates…). `brew upgrade` then goes by the version of
+  # the installed application, so it leaves one that has already updated itself alone.
+  auto_updates true
   depends_on :macos
 
   app "Scanman.app"
